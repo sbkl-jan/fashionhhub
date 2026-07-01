@@ -1,0 +1,13 @@
+- [x] Create server/models/Order.js schema
+- [x] Create server/controllers/orderController.js logic (create, myOrders, allOrders, updateStatus)
+- [x] Create server/routes/orderRoutes.js endpoints
+- [x] Wire order routes in server/server.js
+- [x] Create Checkout.jsx shipping and card payment UI page
+- [x] Create OrderHistory.jsx user order list page
+- [x] Connect admin cockpit Orders tab to view and update shipping status
+- [x] Connect App and Navbar dropdown actions to order list routing
+- [x] Implement bulkAddToCart in cartController.js and clearWishlist in wishlistController.js
+- [x] Mount bulk cart routes in cartRoutes.js and delete wishlist routes in wishlistRoutes.js
+- [x] Implement bulk move-to-bag action in App.jsx
+- [x] Connect Move All to Bag button layout in Wishlist.jsx
+- [x] Verify checkout payments, automatic cart purges, bulk cart actions, wishlist purges, and order tracking logs
